@@ -1,0 +1,32 @@
+mooncake-integration/tests/test_page_batches.py
+  s_e92de246abc674::t_ea89c921ef5bfd 1-42,44,51,55-60,64-68
+  s_e92de246abc674::t_2fe03d5f8fc9e8 43,45-50,52-54,61-63
+mooncake-integration/CMakeLists.txt
+  s_e92de246abc674::t_1879fb976ce43b 147-154
+mooncake-integration/transfer_engine/transfer_engine_py.cpp
+  s_e92de246abc674::t_8b889ddf95c961 881-882,902-903,945-948
+  s_e92de246abc674::t_4b586622ab5a64 859-880,883-893,895-898,904-907,912,939-940,942-944,950
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b0471655651bc6765fdbae5079fd1e98fe8238b9",
+  "prompts": {},
+  "sessions": {
+    "s_e92de246abc674": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c62c-3ca4-7f81-ad3c-d95ac60ed7dd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "cjj <cjj@MacBook-Pro.local>"
+    }
+  },
+  "trace_turns": {
+    "t_1879fb976ce43b": 4,
+    "t_2fe03d5f8fc9e8": 4,
+    "t_4b586622ab5a64": 3,
+    "t_8b889ddf95c961": 4,
+    "t_ea89c921ef5bfd": 4
+  }
+}
